@@ -1,0 +1,6 @@
+{
+  "name": "sunny-whatsapp-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A friendly WhatsApp auto-reply agent powered by Claude."
+}
